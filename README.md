@@ -1,5 +1,7 @@
 # Ignite Task Manager 🚀
 
+[**View Live Demo**](https://aryancodes352.github.io/todo-list/)
+
 A clean, responsive, and modern To-Do List application built with native web technologies. This project is designed to be a simple yet effective tool for managing daily tasks while serving as a high-quality example of Vanilla JavaScript development.
 
 ![To-Do List Preview](https://raw.githubusercontent.com/AryanCodes352/todo-list/main/screenshot.png) *(Note: Add a screenshot to your repo to display it here!)*
